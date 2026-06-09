@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.DS_Store
+npm-debug.log*
+.server.pid
+.dev.pid
+.api.pid
+*.log

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: scrapper-onpe
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: CACHE_TTL_MS
+        value: 15000
