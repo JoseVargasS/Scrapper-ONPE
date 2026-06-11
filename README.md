@@ -13,6 +13,34 @@ Dashboard responsive para consultar mas rapido los resultados oficiales de la se
 - Tema claro/oscuro.
 - Boton de actualizar sin recargar la pagina, con skeleton durante el refresh.
 
+## Capturas de referencia
+
+Capturas tomadas el 10/06/2026 por la noche (America/Bogota), con datos ONPE actualizados alrededor de las 8:00 p. m. Quedan versionadas para documentar como se veia la app mientras el sitio oficial seguia disponible.
+
+### Escritorio oscuro - resumen y candidatos
+
+![Vista escritorio del monitor ONPE con resumen y candidatos](docs/screenshots/onpe-desktop-01-overview.png)
+
+### Escritorio oscuro - mapa y voto exterior
+
+![Vista escritorio del monitor ONPE con mapa del Peru y voto exterior](docs/screenshots/onpe-desktop-02-map.png)
+
+### Escritorio oscuro - regiones y votos especiales
+
+![Vista escritorio del monitor ONPE con regiones ajustadas y votos especiales](docs/screenshots/onpe-desktop-03-details.png)
+
+### Escritorio claro - resumen y candidatos
+
+![Vista escritorio clara del monitor ONPE con resumen y candidatos](docs/screenshots/onpe-light-01-overview.png)
+
+### Escritorio claro - mapa y voto exterior
+
+![Vista escritorio clara del monitor ONPE con mapa del Peru y voto exterior](docs/screenshots/onpe-light-02-map.png)
+
+### Movil
+
+![Vista movil del monitor ONPE](docs/screenshots/onpe-mobile.png)
+
 ## Stack
 
 - Frontend: React + Vite.
